@@ -1,10 +1,5 @@
-- 👋 Hi, I’m @oezil
-- 👀 I’m interested in ...javascript 
-- 🌱 I’m currently learning ... the Mern stack
-- 💞️ I’m looking to collaborate on ... 
-- 📫 How to reach me ...
+# Hi, I'm @oezil | Senior Frontend Engineer
 
-<!---
-oezil/oezil is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🛠️ **Expertise:** Production-grade React, TypeScript, and Next.js architecture.
+- 🧪 **Specialization:** Building robust UI components, complex state management, and automated E2E testing (Playwright/Cypress).
+- ⚙️ **Focus:** Optimizing web performance, DOM manipulation, and writing deterministic automated code verification.
